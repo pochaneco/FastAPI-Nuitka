@@ -1,0 +1,56 @@
+# Python basics
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+.env
+.env.*
+
+# Nuitka build artifacts
+dist/
+*.dist/
+*.build/
+run_server.build/
+run_server.dist/
+run_server.bin
+*.manifest
+
+# Wheels / build
+build/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+logs/
+
+# Coverage / test
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# IDE/editor
+.vscode/
+.idea/
+*.iml
+
+# Docker
+*.tar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.swp
+*.swo
+
+# Local scripts not for commit
+main_custom.pyc
